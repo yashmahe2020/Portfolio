@@ -27,7 +27,7 @@ Built and checked in Chromium at 1440, 820 and 390 px. Fixed the table caption r
 - [x] New senior photo (hero, JSON-LD, og.png); US tile map of bill states in Policy
 - [x] CI: prerender check grepped a string removed on Sep 30 (CI red since); now greps the paper title
 - [ ] Resume PDF still says "Submitted ... AXIOM, ODI" and BabyLM "accepted" (needs source edit + re-export)
-- [ ] Shah Lab paper: add once the arXiv ID is live
+- [x] Shah Lab paper: add once the arXiv ID is live (done 2026-12-01)
 
 ## Review
 Built clean; CI checks pass locally; JSON-LD parses. Chrome screenshots at 1440 and 390 px: no console errors, no horizontal scroll.

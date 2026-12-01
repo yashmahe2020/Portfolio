@@ -2,7 +2,7 @@ export const PROFILE = {
   name: 'Yash Maheshwari',
   kicker: 'ML researcher · Mountain View, California',
   pitch:
-    "I build small language models that perform better with fewer resources, write the benchmark tasks that frontier agents still fail, and bring a student's view of AI to classrooms, conference stages and state legislatures.",
+    "I build small language models that perform better with fewer resources, create benchmarks that test AI agents on healthcare software, and bring a student's view of AI to classrooms, conference stages and state legislatures.",
   now: 'Healthcare AI · Stanford Shah Lab',
   email: 'yashmahe2018@gmail.com',
   github: 'https://github.com/yashmahe2020',
@@ -44,6 +44,30 @@ export interface Paper {
 }
 
 export const FEATURED_RESEARCH: Paper[] = [
+  {
+    badges: [
+      { text: 'Preprint · arXiv 2026', tone: 'indigo' },
+      { text: 'First author · Stanford Shah Lab', tone: 'plain' },
+    ],
+    title: 'Screen2Bench: From Screen Recordings to Faithful and Verifiable Computer-Use Benchmarks',
+    facts: [
+      { term: 'Question', detail: 'Hospitals rarely give outside researchers access to their software. How can we still test AI agents on it?' },
+      { term: 'Finding', detail: 'From screen recordings alone, my system rebuilds working copies of the apps and writes tasks with automatic answer checks. On three simulated healthcare apps, it beat the same agent working without it in 71 of 72 comparisons, with one tie.', strong: true },
+    ],
+    links: [
+      { label: 'arXiv', href: 'https://arxiv.org/abs/2611.39246' },
+      { label: 'PDF', href: 'https://arxiv.org/pdf/2611.39246' },
+    ],
+    chart: {
+      caption: 'Comparisons won out of 72, same agent with vs. without Screen2Bench',
+      bars: [
+        { label: 'Claude Opus 5.5', value: '71 / 72', width: 98.6, tone: 'accent' },
+        { label: 'Claude Sonnet 5.5', value: '67 / 72', width: 93.1, tone: 'accent' },
+        { label: 'Claude Haiku 5.5', value: '64 / 72', width: 88.9, tone: 'accent' },
+      ],
+      note: 'Each comparison is one quality metric for one app; Claude Opus 5.5 had one tie and no losses',
+    },
+  },
   {
     badges: [
       { text: 'Published · BabyLM Workshop, EMNLP 2026', tone: 'indigo' },
@@ -100,6 +124,12 @@ export const MORE_RESEARCH = [
     meta: 'Stanford Medicine × Kinetic',
   },
   {
+    status: 'Invited · under review',
+    title: 'Trace the Ace manuscript',
+    detail: 'predicting student learning outcomes from K-12 tutoring transcripts; top-15 invitation, for the Harvard Data Science Review',
+    meta: 'National Tutoring Observatory',
+  },
+  {
     status: 'Accepted',
     title: 'Small models as math tutors',
     detail: 'the best model got the first step right 93.7% of the time',
@@ -125,6 +155,7 @@ export const EXPERIENCE = [
     org: 'Stanford Medicine, Shah Lab',
     role: 'Research Intern, Healthcare AI',
     bullets: [
+      'First author, Screen2Bench (arXiv): AI agent benchmarks built from screen recordings',
       'Maintaining HealthAdminBench; A/B testing models with AI lab engineers',
       'Building HealthAdminBench V2 on a realistic copy of Epic, the hospital records system',
       'Tracing where each model gets stuck · with Dr. Nigam Shah',

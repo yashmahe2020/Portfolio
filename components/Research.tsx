@@ -65,7 +65,7 @@ const Research: React.FC = () => (
     </ul>
     <p className="research-more">
       <a href={PROFILE.publications} className="btn btn-ghost" rel="me">
-        Abstracts, figures and all publications on my research site →
+        Abstracts and figures for my accepted papers on my research site →
       </a>
     </p>
   </section>
