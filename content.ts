@@ -55,8 +55,9 @@ export const FEATURED_RESEARCH: Paper[] = [
       { term: 'Finding', detail: 'From screen recordings alone, my system rebuilds working copies of the apps and writes tasks with automatic answer checks. On three simulated healthcare apps, it beat the same agent working without it in 71 of 72 comparisons with Claude Opus 5.5, with one tie.', strong: true },
     ],
     links: [
+      { label: 'Summary & figures', href: 'https://research.yash-maheshwari.com/papers/screen2bench-2026' },
       { label: 'arXiv', href: 'https://arxiv.org/abs/2611.39246' },
-      { label: 'PDF', href: 'https://arxiv.org/pdf/2611.39246' },
+      { label: 'Code', href: 'https://github.com/som-shahlab/screen2bench' },
     ],
     chart: {
       caption: 'Comparisons won out of 72, same agent with vs. without Screen2Bench',
