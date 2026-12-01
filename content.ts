@@ -52,7 +52,7 @@ export const FEATURED_RESEARCH: Paper[] = [
     title: 'Screen2Bench: From Screen Recordings to Faithful and Verifiable Computer-Use Benchmarks',
     facts: [
       { term: 'Question', detail: 'Hospitals rarely give outside researchers access to their software. How can we still test AI agents on it?' },
-      { term: 'Finding', detail: 'From screen recordings alone, my system rebuilds working copies of the apps and writes tasks with automatic answer checks. On three simulated healthcare apps, it beat the same agent working without it in 71 of 72 comparisons, with one tie.', strong: true },
+      { term: 'Finding', detail: 'From screen recordings alone, my system rebuilds working copies of the apps and writes tasks with automatic answer checks. On three simulated healthcare apps, it beat the same agent working without it in 71 of 72 comparisons with Claude Opus 5.5, with one tie.', strong: true },
     ],
     links: [
       { label: 'arXiv', href: 'https://arxiv.org/abs/2611.39246' },
@@ -65,7 +65,7 @@ export const FEATURED_RESEARCH: Paper[] = [
         { label: 'Claude Sonnet 5.5', value: '67 / 72', width: 93.1, tone: 'accent' },
         { label: 'Claude Haiku 5.5', value: '64 / 72', width: 88.9, tone: 'accent' },
       ],
-      note: 'Each comparison is one quality metric for one app; Claude Opus 5.5 had one tie and no losses',
+      note: 'Metric-level comparisons across three simulated healthcare apps; Claude Opus 5.5 had one tie and no losses',
     },
   },
   {
